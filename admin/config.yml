@@ -1,7 +1,7 @@
 backend:
   name: github
   # Sesuaikan nama repo ini jika berbeda setelah project di-push ke GitHub.
-  repo: Arsawinataa/arsfam-web
+  repo: Arsawinataa/ars-web
   branch: main
 
 media_folder: assets/uploads
