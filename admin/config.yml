@@ -1,0 +1,122 @@
+backend:
+  name: github
+  # Sesuaikan nama repo ini jika berbeda setelah project di-push ke GitHub.
+  repo: Arsawinataa/arsfam-web
+  branch: main
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: landing_page
+    label: Konten Website
+    files:
+      - name: content
+        label: Landing Page ARS
+        file: data/content.json
+        fields:
+          - label: Metadata Situs
+            name: site
+            widget: object
+            fields:
+              - { label: Judul Tab Browser, name: title, widget: string }
+              - { label: Deskripsi Situs, name: description, widget: text }
+              - { label: Label Buka Menu, name: menuOpenLabel, widget: string }
+              - { label: Label Tutup Menu, name: menuCloseLabel, widget: string }
+              - { label: Pesan Jika Konten Gagal Dimuat, name: contentError, widget: text }
+
+          - label: Identitas Brand
+            name: brand
+            widget: object
+            fields:
+              - { label: Nama Brand, name: name, widget: string }
+              - { label: Teks Watermark Hero, name: watermark, widget: string }
+
+          - label: Navigasi
+            name: navigation
+            widget: list
+            fields:
+              - { label: Teks Link, name: label, widget: string }
+              - { label: Tujuan Link, name: href, widget: string }
+
+          - label: Hero
+            name: hero
+            widget: object
+            fields:
+              - { label: Heading Utama, name: heading, widget: string }
+              - { label: Subjudul, name: subtitle, widget: text }
+              - { label: Link WhatsApp, name: whatsappUrl, widget: string }
+              - { label: Label Aksesibilitas WhatsApp, name: whatsappLabel, widget: string }
+              - { label: Teks Tombol Utama, name: primaryButtonText, widget: string }
+              - { label: Teks Tombol Sekunder, name: secondaryButtonText, widget: string }
+              - { label: Link Tombol Sekunder, name: secondaryButtonUrl, widget: string }
+
+          - label: Stats
+            name: stats
+            widget: list
+            fields:
+              - { label: Angka / Nilai, name: value, widget: string }
+              - { label: Keterangan, name: label, widget: string }
+
+          - label: Layanan
+            name: layanan
+            widget: object
+            fields:
+              - { label: Label Section, name: eyebrow, widget: string }
+              - { label: Judul Section, name: title, widget: text }
+              - label: Kartu Layanan
+                name: cards
+                widget: list
+                fields:
+                  - { label: Judul Kartu, name: title, widget: string }
+                  - { label: Deskripsi, name: description, widget: text }
+                  - { label: Fitur, name: features, widget: list }
+                  - { label: Teks Tombol, name: buttonText, widget: string }
+                  - { label: Link WhatsApp, name: whatsappUrl, widget: string }
+                  - { label: Kartu Unggulan, name: featured, widget: boolean, default: false }
+
+          - label: Keunggulan
+            name: keunggulan
+            widget: object
+            fields:
+              - { label: Label Section, name: eyebrow, widget: string }
+              - { label: Judul Section, name: title, widget: text }
+              - label: Kartu Keunggulan
+                name: cards
+                widget: list
+                fields:
+                  - label: Ikon
+                    name: icon
+                    widget: select
+                    options:
+                      - { label: Jam, value: clock }
+                      - { label: Dompet, value: wallet }
+                      - { label: Bubble Chat, value: message-circle-more }
+                      - { label: Grid, value: layout-grid }
+                  - { label: Judul Kartu, name: title, widget: string }
+                  - { label: Deskripsi, name: description, widget: text }
+
+          - label: FAQ
+            name: faq
+            widget: object
+            fields:
+              - { label: Label Section, name: eyebrow, widget: string }
+              - { label: Judul Section, name: title, widget: string }
+              - label: Pertanyaan dan Jawaban
+                name: items
+                widget: list
+                fields:
+                  - { label: Pertanyaan, name: question, widget: string }
+                  - { label: Jawaban, name: answer, widget: text }
+
+          - label: Footer
+            name: footer
+            widget: object
+            fields:
+              - { label: Tagline (gunakan baris baru untuk pemisah), name: tagline, widget: text }
+              - { label: Nomor WhatsApp, name: whatsappNumber, widget: string }
+              - { label: Link WhatsApp, name: whatsappUrl, widget: string }
+              - { label: Email, name: email, widget: string }
+              - { label: Link Instagram, name: instagramUrl, widget: string }
+              - { label: Link Facebook, name: facebookUrl, widget: string }
+              - { label: Teks Copyright, name: copyright, widget: string }

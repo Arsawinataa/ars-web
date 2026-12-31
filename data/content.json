@@ -1,0 +1,153 @@
+{
+  "site": {
+    "title": "ARS. — Solusi Digital untuk Usaha dan Lembaga",
+    "description": "ARS menyediakan solusi digital profesional untuk profil, katalog layanan, dan kontak resmi usaha serta lembaga Anda.",
+    "menuOpenLabel": "Buka menu navigasi",
+    "menuCloseLabel": "Tutup menu navigasi",
+    "contentError": "Konten halaman gagal dimuat. Jalankan situs melalui Live Server dan periksa data/content.json."
+  },
+  "brand": {
+    "name": "ARS.",
+    "watermark": "ARS"
+  },
+  "navigation": [
+    {
+      "label": "Layanan",
+      "href": "#layanan"
+    },
+    {
+      "label": "Keunggulan",
+      "href": "#keunggulan"
+    },
+    {
+      "label": "FAQ",
+      "href": "#faq"
+    }
+  ],
+  "hero": {
+    "heading": "Hadirkan Pusat Informasi Resmi untuk Usaha dan Lembaga Anda",
+    "subtitle": "Solusi digital yang dirancang khusus untuk menampilkan profil, katalog layanan, dan kontak resmi secara profesional, ringan di berbagai perangkat serta siap menunjang kebutuhan operasional Anda.",
+    "whatsappUrl": "https://wa.me/?text=Halo%20ARS%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20Anda.",
+    "whatsappLabel": "Hubungi ARS melalui WhatsApp",
+    "primaryButtonText": "Hubungi Kami",
+    "secondaryButtonText": "Lihat Layanan",
+    "secondaryButtonUrl": "#layanan"
+  },
+  "stats": [
+    {
+      "value": "100%",
+      "label": "Responsif di semua device"
+    },
+    {
+      "value": "< 2 dtk",
+      "label": "Rata-rata waktu muat"
+    },
+    {
+      "value": "3-14 Hari",
+      "label": "Waktu pengerjaan"
+    }
+  ],
+  "layanan": {
+    "eyebrow": "Layanan Kami",
+    "title": "Pilih paket yang pas\nuntuk target bisnis Anda",
+    "cards": [
+      {
+        "title": "Kuliner & Minuman",
+        "description": "Cocok untuk warung, kafe, katering, atau usaha makanan dan minuman rumahan agar daftar menu mudah dilihat pelanggan sebelum memesan.",
+        "features": [
+          "Daftar menu, foto & harga",
+          "Pesan langsung via WhatsApp",
+          "Jam buka & Google Maps"
+        ],
+        "buttonText": "Diskusi Kebutuhan",
+        "whatsappUrl": "https://wa.me/?text=Halo%20ARS%2C%20saya%20ingin%20berdiskusi%20tentang%20paket%20Kuliner%20%26%20Minuman.",
+        "featured": false
+      },
+      {
+        "title": "Usaha & Jasa",
+        "description": "Solusi praktis untuk bengkel, laundry, barbershop, servis, atau usaha jasa lokal agar terlihat lebih resmi dan mudah dihubungi.",
+        "features": [
+          "Profil & daftar layanan",
+          "Jam buka & lokasi Maps",
+          "Tombol chat WhatsApp"
+        ],
+        "buttonText": "Diskusi Kebutuhan",
+        "whatsappUrl": "https://wa.me/?text=Halo%20ARS%2C%20saya%20ingin%20berdiskusi%20tentang%20paket%20Usaha%20%26%20Jasa.",
+        "featured": false
+      },
+      {
+        "title": "Kebutuhan Custom",
+        "description": "Punya kebutuhan khusus seperti landing page promosi, katalog produk rumahan, atau kartu nama digital dengan tampilan sesuai konsep Anda.",
+        "features": [
+          "Desain sesuai kebutuhan",
+          "Ringan & tanpa sistem rumit",
+          "Konsultasi gratis via WA"
+        ],
+        "buttonText": "Diskusi Kebutuhan",
+        "whatsappUrl": "https://wa.me/?text=Halo%20ARS%2C%20saya%20ingin%20berdiskusi%20tentang%20kebutuhan%20custom.",
+        "featured": true
+      }
+    ]
+  },
+  "keunggulan": {
+    "eyebrow": "Keunggulan",
+    "title": "DIRANCANG UNTUK MEMBERI\nHASIL NYATA BAGI BISNIS ANDA",
+    "cards": [
+      {
+        "icon": "clock",
+        "title": "Pengerjaan Cepat & Terarah",
+        "description": "Tidak perlu menunggu berminggu-minggu. Karena fokus pada website statis yang ringkas, situs usaha Anda bisa selesai dan siap dipakai dalam hitungan hari."
+      },
+      {
+        "icon": "wallet",
+        "title": "Tanpa Biaya Bulanan Rumit",
+        "description": "Dibangun tanpa database atau server berat. Anda cukup mengurus biaya domain tahunan saja tanpa pusing memikirkan tagihan pemeliharaan bulanan."
+      },
+      {
+        "icon": "message-circle-more",
+        "title": "Integrasi WhatsApp",
+        "description": "Setiap tombol pesan, tanya harga, atau konsultasi langsung mengarah ke WhatsApp Anda. Calon pelanggan tidak perlu repot bikin akun atau mengisi form panjang."
+      },
+      {
+        "icon": "layout-grid",
+        "title": "Tampilan Rapi & Mudah Dibaca",
+        "description": "Struktur halaman disusun bersih dan nyaman dibuka dari HP maupun laptop, sehingga pengunjung langsung menemukan info penting tanpa bingung."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Pertanyaan yang sering ditanyakan",
+    "items": [
+      {
+        "question": "Berapa lama waktu pengerjaan website?",
+        "answer": "Waktu pengerjaan berkisar antara 3 hingga 14 hari kerja, tergantung kelengkapan materi yang Anda kirimkan dan tingkat kerumitan desain."
+      },
+      {
+        "question": "Apakah ada biaya bulanan?",
+        "answer": "Tidak ada biaya bulanan. Website dibangun secara statis tanpa server berat atau database, sehingga Anda cukup membayar biaya perpanjangan domain tahunan saja."
+      },
+      {
+        "question": "Apakah tampilan website rapi saat dibuka di HP?",
+        "answer": "Ya, 100% responsif. Seluruh halaman dirancang agar tetap rapi, proporsional, dan ringan saat diakses melalui smartphone, tablet, maupun laptop."
+      },
+      {
+        "question": "Bagaimana kalau saya ingin revisi setelah desain selesai?",
+        "answer": "Anda mendapatkan jatah revisi minor (seperti penyesuaian teks, foto, atau link kontak) sebanyak 1–2 kali sebelum website resmi ditayangkan."
+      },
+      {
+        "question": "Apa saja yang perlu saya siapkan sebelum membuat website?",
+        "answer": "Cukup siapkan informasi dasar usaha seperti nama usaha, deskripsi singkat, daftar produk/layanan beserta harganya, foto pendukung, alamat/link Google Maps, serta nomor WhatsApp aktif."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Jasa pembuatan\nwebsite statis ringan",
+    "whatsappNumber": "+62 82144253971",
+    "whatsappUrl": "https://wa.me/6282144253971",
+    "email": "arsawinataakbar@gmail.com",
+    "instagramUrl": "https://www.instagram.com/",
+    "facebookUrl": "https://www.facebook.com/",
+    "copyright": "© 2027 Arsfam Web. All rights reserved."
+  }
+}
