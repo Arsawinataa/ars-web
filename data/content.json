@@ -8,7 +8,8 @@
   },
   "brand": {
     "name": "ARS.",
-    "watermark": "ARS"
+    "watermark": "ARS",
+    "homeUrl": "#top"
   },
   "navigation": [
     {
@@ -27,7 +28,7 @@
   "hero": {
     "heading": "Hadirkan Pusat Informasi Resmi untuk Usaha dan Lembaga Anda",
     "subtitle": "Solusi digital yang dirancang khusus untuk menampilkan profil, katalog layanan, dan kontak resmi secara profesional, ringan di berbagai perangkat serta siap menunjang kebutuhan operasional Anda.",
-    "whatsappUrl": "https://wa.me/?text=Halo%20ARS%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20Anda.",
+    "whatsappUrl": "https://api.whatsapp.com/send/?phone=6282144253971&text=Halo%20ARS.%2C%20saya%20tertarik%20dengan%20jasa%20pembuatan%20website&type=phone_number&app_absent=0",
     "whatsappLabel": "Hubungi ARS melalui WhatsApp",
     "primaryButtonText": "Hubungi Kami",
     "secondaryButtonText": "Lihat Layanan",
@@ -60,7 +61,7 @@
           "Jam buka & Google Maps"
         ],
         "buttonText": "Diskusi Kebutuhan",
-        "whatsappUrl": "https://wa.me/?text=Halo%20ARS%2C%20saya%20ingin%20berdiskusi%20tentang%20paket%20Kuliner%20%26%20Minuman.",
+        "whatsappUrl": "https://api.whatsapp.com/send/?phone=6282144253971&text=Halo%20ARS.%2C%20saya%20tertarik%20dengan%20jasa%20pembuatan%20website&type=phone_number&app_absent=0",
         "featured": false
       },
       {
@@ -72,7 +73,7 @@
           "Tombol chat WhatsApp"
         ],
         "buttonText": "Diskusi Kebutuhan",
-        "whatsappUrl": "https://wa.me/?text=Halo%20ARS%2C%20saya%20ingin%20berdiskusi%20tentang%20paket%20Usaha%20%26%20Jasa.",
+        "whatsappUrl": "https://api.whatsapp.com/send/?phone=6282144253971&text=Halo%20ARS.%2C%20saya%20tertarik%20dengan%20jasa%20pembuatan%20website&type=phone_number&app_absent=0",
         "featured": false
       },
       {
@@ -84,7 +85,7 @@
           "Konsultasi gratis via WA"
         ],
         "buttonText": "Diskusi Kebutuhan",
-        "whatsappUrl": "https://wa.me/?text=Halo%20ARS%2C%20saya%20ingin%20berdiskusi%20tentang%20kebutuhan%20custom.",
+        "whatsappUrl": "https://api.whatsapp.com/send/?phone=6282144253971&text=Halo%20ARS.%2C%20saya%20tertarik%20dengan%20jasa%20pembuatan%20website&type=phone_number&app_absent=0",
         "featured": true
       }
     ]
@@ -144,7 +145,7 @@
   "footer": {
     "tagline": "Jasa pembuatan\nwebsite statis ringan",
     "whatsappNumber": "+62 82144253971",
-    "whatsappUrl": "https://wa.me/6282144253971",
+    "whatsappUrl": "https://api.whatsapp.com/send/?phone=6282144253971&text=Halo%20ARS.%2C%20saya%20tertarik%20dengan%20jasa%20pembuatan%20website&type=phone_number&app_absent=0",
     "email": "arsawinataakbar@gmail.com",
     "instagramUrl": "https://www.instagram.com/",
     "facebookUrl": "https://www.facebook.com/",

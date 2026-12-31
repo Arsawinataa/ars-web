@@ -31,6 +31,7 @@ collections:
             fields:
               - { label: Nama Brand, name: name, widget: string }
               - { label: Teks Watermark Hero, name: watermark, widget: string }
+              - { label: Tautan Logo ke Bagian Atas, name: homeUrl, widget: string }
 
           - label: Navigasi
             name: navigation

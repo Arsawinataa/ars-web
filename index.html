@@ -889,7 +889,7 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#" aria-label="Beranda"></a>
+      <a class="brand" href="#top" aria-label="Beranda"></a>
 
       <nav class="primary-nav" id="primary-navigation" aria-label="Navigasi utama">
       </nav>
@@ -932,7 +932,7 @@
     <p class="content-error" id="content-error" role="alert" hidden></p>
 
     <main>
-      <section class="hero" aria-labelledby="hero-title">
+      <section class="hero" id="top" aria-labelledby="hero-title">
         <div class="hero-content">
           <h1 id="hero-title"></h1>
           <p></p>
@@ -981,7 +981,7 @@
       <div class="footer-container">
         <div class="footer-grid">
           <div class="footer-brand-column">
-            <a class="footer-brand" href="#" aria-label="Beranda"></a>
+            <a class="footer-brand" href="#top" aria-label="Beranda"></a>
             <p class="footer-tagline"></p>
           </div>
 
@@ -1255,11 +1255,11 @@
         );
       }
 
-      function renderFooter(section, brandName, navigation) {
+      function renderFooter(section, brandName, brandHomeUrl, navigation) {
         const brand = document.querySelector(".footer-brand");
         brand.textContent = brandName;
         brand.setAttribute("aria-label", `${brandName} kembali ke atas`);
-        setHref(brand, "#");
+        setHref(brand, brandHomeUrl);
         setMultilineText(document.querySelector(".footer-tagline"), section.tagline);
         renderNavigation(".footer-nav", navigation);
 
@@ -1297,7 +1297,7 @@
         document.querySelector('meta[name="description"]').content = content.site.description;
         document.querySelector(".brand").textContent = content.brand.name;
         document.querySelector(".brand").setAttribute("aria-label", `${content.brand.name} beranda`);
-        setHref(document.querySelector(".brand"), "#");
+        setHref(document.querySelector(".brand"), content.brand.homeUrl);
         document.querySelector(".hero").dataset.watermark = content.brand.watermark;
         renderNavigation(".primary-nav", content.navigation);
 
@@ -1319,7 +1319,7 @@
         renderServices(content.layanan);
         renderAdvantages(content.keunggulan);
         renderFaq(content.faq);
-        renderFooter(content.footer, content.brand.name, content.navigation);
+        renderFooter(content.footer, content.brand.name, content.brand.homeUrl, content.navigation);
       }
 
       document.addEventListener("DOMContentLoaded", () => {
