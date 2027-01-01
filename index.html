@@ -793,8 +793,30 @@
         }
 
         .services-grid {
-          grid-template-columns: 1fr;
-          gap: 18px;
+          display: flex;
+          gap: 16px;
+          overflow-x: auto;
+          padding: 2px 2px 14px;
+          scroll-snap-type: x mandatory;
+          scrollbar-color: var(--brand) transparent;
+          scrollbar-width: thin;
+          touch-action: pan-x;
+        }
+
+        .services-grid::-webkit-scrollbar,
+        .advantages-grid::-webkit-scrollbar {
+          height: 5px;
+        }
+
+        .services-grid::-webkit-scrollbar-thumb,
+        .advantages-grid::-webkit-scrollbar-thumb {
+          border-radius: 999px;
+          background: var(--brand);
+        }
+
+        .service-card {
+          flex: 0 0 88%;
+          scroll-snap-align: start;
         }
 
         .services-title {
@@ -817,12 +839,24 @@
         }
 
         .advantages-grid {
-          grid-template-columns: 1fr;
+          display: flex;
           gap: 16px;
+          overflow-x: auto;
+          padding: 2px 2px 14px;
+          scroll-snap-type: x mandatory;
+          scrollbar-color: var(--brand) transparent;
+          scrollbar-width: thin;
+          touch-action: pan-x;
         }
 
         .advantage-card {
-          padding: 22px;
+          flex: 0 0 88%;
+          padding: 22px 18px;
+          scroll-snap-align: start;
+        }
+
+        .advantage-card h3 {
+          font-size: 18px;
         }
 
         .faq {
